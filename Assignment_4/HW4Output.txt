@@ -1,0 +1,387 @@
+-- listing properties --
+Delimiter=,
+Stage=production
+DataFileName=vehiclesHW4.txt
+LogFileName=HW4Output.txt
+
+---- Verifying equals(), compareTo() and hashCode() are consistent ----
+Car compareTo() invoked: Car - Engine Size: 4 | Power Source GASOLINE compared to Car - Engine Size: 4 | Power Source GASOLINE
+Car compareTo() invoked: Car - Engine Size: 4 | Power Source GASOLINE compared to Car - Engine Size: 60 | Power Source DEISEL
+Equivalent:   Car - Engine Size: 4 | Power Source GASOLINE (hashCode -1920794918) and Car - Engine Size: 4 | Power Source GASOLINE (hashCode -1920794918)
+  equals() returned: true
+  compareTo() returned: 0
+  same hashCode: true
+Inequivalent: Car - Engine Size: 4 | Power Source GASOLINE (hashCode -1920794918) and Car - Engine Size: 60 | Power Source DEISEL (hashCode 30780331)
+  equals() returned: false
+  compareTo() returned: -1
+  same hashCode: false
+  Car is consistent
+Car compareTo() invoked: Car - Engine Size: 9 | Power Source FUELOIL compared to Car - Engine Size: 9 | Power Source FUELOIL
+Car compareTo() invoked: Car - Engine Size: 9 | Power Source FUELOIL compared to Car - Engine Size: 9 | Power Source ELECTRICITY
+Equivalent:   Car - Engine Size: 9 | Power Source FUELOIL (hashCode -800818424) and Car - Engine Size: 9 | Power Source FUELOIL (hashCode -800818424)
+  equals() returned: true
+  compareTo() returned: 0
+  same hashCode: true
+Inequivalent: Car - Engine Size: 9 | Power Source FUELOIL (hashCode -800818424) and Car - Engine Size: 9 | Power Source ELECTRICITY (hashCode 1227821689)
+  equals() returned: false
+  compareTo() returned: 1
+  same hashCode: false
+  Car is consistent
+Boat compareTo() invoked: Boat - Boat Length: 100 | Power Source: FUELOIL compared to Boat - Boat Length: 100 | Power Source: FUELOIL
+Boat compareTo() invoked: Boat - Boat Length: 100 | Power Source: FUELOIL compared to Boat - Boat Length: 42 | Power Source: ELECTRICITY
+Equivalent:   Boat - Boat Length: 100 | Power Source: FUELOIL (hashCode -800818333) and Boat - Boat Length: 100 | Power Source: FUELOIL (hashCode -800818333)
+  equals() returned: true
+  compareTo() returned: 0
+  same hashCode: true
+Inequivalent: Boat - Boat Length: 100 | Power Source: FUELOIL (hashCode -800818333) and Boat - Boat Length: 42 | Power Source: ELECTRICITY (hashCode 1227821722)
+  equals() returned: false
+  compareTo() returned: 1
+  same hashCode: false
+  Boat is consistent
+Boat compareTo() invoked: Boat - Boat Length: 300 | Power Source: GASOLINE compared to Boat - Boat Length: 300 | Power Source: GASOLINE
+Boat compareTo() invoked: Boat - Boat Length: 300 | Power Source: GASOLINE compared to Boat - Boat Length: 300 | Power Source: DEISEL
+Equivalent:   Boat - Boat Length: 300 | Power Source: GASOLINE (hashCode -1920794622) and Boat - Boat Length: 300 | Power Source: GASOLINE (hashCode -1920794622)
+  equals() returned: true
+  compareTo() returned: 0
+  same hashCode: true
+Inequivalent: Boat - Boat Length: 300 | Power Source: GASOLINE (hashCode -1920794622) and Boat - Boat Length: 300 | Power Source: DEISEL (hashCode 30780571)
+  equals() returned: false
+  compareTo() returned: -1
+  same hashCode: false
+  Boat is consistent
+Bus compareTo() invoked: Bus - Bus Length: 300 | Power Source DEISEL compared to Bus - Bus Length: 300 | Power Source DEISEL
+Bus compareTo() invoked: Bus - Bus Length: 300 | Power Source DEISEL compared to Bus - Bus Length: 500 | Power Source GASOLINE
+Equivalent:   Bus - Bus Length: 300 | Power Source DEISEL (hashCode 30780571) and Bus - Bus Length: 300 | Power Source DEISEL (hashCode 30780571)
+  equals() returned: true
+  compareTo() returned: 0
+  same hashCode: true
+Inequivalent: Bus - Bus Length: 300 | Power Source DEISEL (hashCode 30780571) and Bus - Bus Length: 500 | Power Source GASOLINE (hashCode -1920794422)
+  equals() returned: false
+  compareTo() returned: -1
+  same hashCode: false
+  Bus is consistent
+Bus compareTo() invoked: Bus - Bus Length: 450 | Power Source ELECTRICITY compared to Bus - Bus Length: 450 | Power Source ELECTRICITY
+Bus compareTo() invoked: Bus - Bus Length: 450 | Power Source ELECTRICITY compared to Bus - Bus Length: 450 | Power Source FUELOIL
+Equivalent:   Bus - Bus Length: 450 | Power Source ELECTRICITY (hashCode 1227822130) and Bus - Bus Length: 450 | Power Source ELECTRICITY (hashCode 1227822130)
+  equals() returned: true
+  compareTo() returned: 0
+  same hashCode: true
+Inequivalent: Bus - Bus Length: 450 | Power Source ELECTRICITY (hashCode 1227822130) and Bus - Bus Length: 450 | Power Source FUELOIL (hashCode -800817983)
+  equals() returned: false
+  compareTo() returned: -1
+  same hashCode: false
+  Bus is consistent
+
+---- Reading vehiclesHW4.txt and populating the TreeSets (natural ordering) ----
+Car compareTo() invoked: Car - Engine Size: 4 | Power Source GASOLINE compared to Car - Engine Size: 4 | Power Source GASOLINE
+Line 2 - add(Car - Engine Size: 4 | Power Source GASOLINE) returned: true
+Car compareTo() invoked: Car - Engine Size: 4 | Power Source FUELOIL compared to Car - Engine Size: 4 | Power Source GASOLINE
+Line 3 - add(Car - Engine Size: 4 | Power Source FUELOIL) returned: true
+Car compareTo() invoked: Car - Engine Size: 5 | Power Source GASOLINE compared to Car - Engine Size: 4 | Power Source GASOLINE
+Line 4 - add(Car - Engine Size: 5 | Power Source GASOLINE) returned: true
+Boat compareTo() invoked: Boat - Boat Length: 100 | Power Source: GASOLINE compared to Boat - Boat Length: 100 | Power Source: GASOLINE
+Line 5 - add(Boat - Boat Length: 100 | Power Source: GASOLINE) returned: true
+Boat compareTo() invoked: Boat - Boat Length: 100 | Power Source: GASOLINE compared to Boat - Boat Length: 100 | Power Source: GASOLINE
+Line 6 - add(Boat - Boat Length: 100 | Power Source: GASOLINE) returned: false
+Boat compareTo() invoked: Boat - Boat Length: 110 | Power Source: FUELOIL compared to Boat - Boat Length: 100 | Power Source: GASOLINE
+Line 7 - add(Boat - Boat Length: 110 | Power Source: FUELOIL) returned: true
+Line 8 - Invalid line, expected a vehicle type, a power source and a size
+Line 9 - Invalid boat information
+Line 10 - Invalid vehicle type
+Car compareTo() invoked: Car - Engine Size: 6 | Power Source FUELOIL compared to Car - Engine Size: 4 | Power Source GASOLINE
+Car compareTo() invoked: Car - Engine Size: 6 | Power Source FUELOIL compared to Car - Engine Size: 5 | Power Source GASOLINE
+Line 11 - add(Car - Engine Size: 6 | Power Source FUELOIL) returned: true
+Line 12 - Invalid boat information
+Car compareTo() invoked: Car - Engine Size: 6 | Power Source DEISEL compared to Car - Engine Size: 4 | Power Source GASOLINE
+Car compareTo() invoked: Car - Engine Size: 6 | Power Source DEISEL compared to Car - Engine Size: 5 | Power Source GASOLINE
+Car compareTo() invoked: Car - Engine Size: 6 | Power Source DEISEL compared to Car - Engine Size: 6 | Power Source FUELOIL
+Line 13 - add(Car - Engine Size: 6 | Power Source DEISEL) returned: true
+Boat compareTo() invoked: Boat - Boat Length: 300 | Power Source: ELECTRICITY compared to Boat - Boat Length: 100 | Power Source: GASOLINE
+Boat compareTo() invoked: Boat - Boat Length: 300 | Power Source: ELECTRICITY compared to Boat - Boat Length: 110 | Power Source: FUELOIL
+Line 14 - add(Boat - Boat Length: 300 | Power Source: ELECTRICITY) returned: true
+Boat compareTo() invoked: Boat - Boat Length: 300 | Power Source: FUELOIL compared to Boat - Boat Length: 110 | Power Source: FUELOIL
+Boat compareTo() invoked: Boat - Boat Length: 300 | Power Source: FUELOIL compared to Boat - Boat Length: 300 | Power Source: ELECTRICITY
+Line 15 - add(Boat - Boat Length: 300 | Power Source: FUELOIL) returned: true
+Boat compareTo() invoked: Boat - Boat Length: 330 | Power Source: ELECTRICITY compared to Boat - Boat Length: 110 | Power Source: FUELOIL
+Boat compareTo() invoked: Boat - Boat Length: 330 | Power Source: ELECTRICITY compared to Boat - Boat Length: 300 | Power Source: ELECTRICITY
+Boat compareTo() invoked: Boat - Boat Length: 330 | Power Source: ELECTRICITY compared to Boat - Boat Length: 300 | Power Source: FUELOIL
+Line 16 - add(Boat - Boat Length: 330 | Power Source: ELECTRICITY) returned: true
+Boat compareTo() invoked: Boat - Boat Length: 300 | Power Source: FUELOIL compared to Boat - Boat Length: 110 | Power Source: FUELOIL
+Boat compareTo() invoked: Boat - Boat Length: 300 | Power Source: FUELOIL compared to Boat - Boat Length: 300 | Power Source: FUELOIL
+Line 17 - add(Boat - Boat Length: 300 | Power Source: FUELOIL) returned: false
+Car compareTo() invoked: Car - Engine Size: 9 | Power Source GASOLINE compared to Car - Engine Size: 4 | Power Source GASOLINE
+Car compareTo() invoked: Car - Engine Size: 9 | Power Source GASOLINE compared to Car - Engine Size: 6 | Power Source FUELOIL
+Car compareTo() invoked: Car - Engine Size: 9 | Power Source GASOLINE compared to Car - Engine Size: 6 | Power Source DEISEL
+Line 18 - add(Car - Engine Size: 9 | Power Source GASOLINE) returned: true
+Line 19 - Invalid engine size -98: must be between 1 and 199
+edu.monmouth.vehicle.CarException: Invalid engine size -98: must be between 1 and 199
+	at Assignment_4/edu.monmouth.vehicle.Car.setEngineSize(Car.java:20)
+	at Assignment_4/edu.monmouth.vehicle.Car.<init>(Car.java:10)
+	at Assignment_4/edu.monmouth.hw4.HW4.addVehicle(HW4.java:238)
+	at Assignment_4/edu.monmouth.hw4.HW4.readDataFile(HW4.java:207)
+	at Assignment_4/edu.monmouth.hw4.HW4.main(HW4.java:33)
+Line 20 - Invalid car information
+Line 21 - Invalid line, expected a vehicle type, a power source and a size
+Line 22 - Invalid boat length 81902: must be between 1 and 1300
+edu.monmouth.vehicle.BoatException: Invalid boat length 81902: must be between 1 and 1300
+	at Assignment_4/edu.monmouth.vehicle.Boat.setBoatLength(Boat.java:20)
+	at Assignment_4/edu.monmouth.vehicle.Boat.<init>(Boat.java:10)
+	at Assignment_4/edu.monmouth.hw4.HW4.addVehicle(HW4.java:257)
+	at Assignment_4/edu.monmouth.hw4.HW4.readDataFile(HW4.java:207)
+	at Assignment_4/edu.monmouth.hw4.HW4.main(HW4.java:33)
+Car compareTo() invoked: Car - Engine Size: 10 | Power Source ELECTRICITY compared to Car - Engine Size: 4 | Power Source GASOLINE
+Car compareTo() invoked: Car - Engine Size: 10 | Power Source ELECTRICITY compared to Car - Engine Size: 6 | Power Source FUELOIL
+Car compareTo() invoked: Car - Engine Size: 10 | Power Source ELECTRICITY compared to Car - Engine Size: 6 | Power Source DEISEL
+Car compareTo() invoked: Car - Engine Size: 10 | Power Source ELECTRICITY compared to Car - Engine Size: 9 | Power Source GASOLINE
+Line 23 - add(Car - Engine Size: 10 | Power Source ELECTRICITY) returned: true
+Car compareTo() invoked: Car - Engine Size: 11 | Power Source ELECTRICITY compared to Car - Engine Size: 4 | Power Source GASOLINE
+Car compareTo() invoked: Car - Engine Size: 11 | Power Source ELECTRICITY compared to Car - Engine Size: 6 | Power Source FUELOIL
+Car compareTo() invoked: Car - Engine Size: 11 | Power Source ELECTRICITY compared to Car - Engine Size: 9 | Power Source GASOLINE
+Car compareTo() invoked: Car - Engine Size: 11 | Power Source ELECTRICITY compared to Car - Engine Size: 10 | Power Source ELECTRICITY
+Line 24 - add(Car - Engine Size: 11 | Power Source ELECTRICITY) returned: true
+Car compareTo() invoked: Car - Engine Size: 10 | Power Source DEISEL compared to Car - Engine Size: 6 | Power Source FUELOIL
+Car compareTo() invoked: Car - Engine Size: 10 | Power Source DEISEL compared to Car - Engine Size: 9 | Power Source GASOLINE
+Car compareTo() invoked: Car - Engine Size: 10 | Power Source DEISEL compared to Car - Engine Size: 10 | Power Source ELECTRICITY
+Car compareTo() invoked: Car - Engine Size: 10 | Power Source DEISEL compared to Car - Engine Size: 11 | Power Source ELECTRICITY
+Line 25 - add(Car - Engine Size: 10 | Power Source DEISEL) returned: true
+Car compareTo() invoked: Car - Engine Size: 1 | Power Source DEISEL compared to Car - Engine Size: 6 | Power Source FUELOIL
+Car compareTo() invoked: Car - Engine Size: 1 | Power Source DEISEL compared to Car - Engine Size: 4 | Power Source GASOLINE
+Car compareTo() invoked: Car - Engine Size: 1 | Power Source DEISEL compared to Car - Engine Size: 4 | Power Source FUELOIL
+Line 26 - add(Car - Engine Size: 1 | Power Source DEISEL) returned: true
+Car compareTo() invoked: Car - Engine Size: 9 | Power Source FUELOIL compared to Car - Engine Size: 6 | Power Source FUELOIL
+Car compareTo() invoked: Car - Engine Size: 9 | Power Source FUELOIL compared to Car - Engine Size: 9 | Power Source GASOLINE
+Car compareTo() invoked: Car - Engine Size: 9 | Power Source FUELOIL compared to Car - Engine Size: 6 | Power Source DEISEL
+Line 27 - add(Car - Engine Size: 9 | Power Source FUELOIL) returned: true
+Boat compareTo() invoked: Boat - Boat Length: 42 | Power Source: ELECTRICITY compared to Boat - Boat Length: 110 | Power Source: FUELOIL
+Boat compareTo() invoked: Boat - Boat Length: 42 | Power Source: ELECTRICITY compared to Boat - Boat Length: 100 | Power Source: GASOLINE
+Line 28 - add(Boat - Boat Length: 42 | Power Source: ELECTRICITY) returned: true
+Car compareTo() invoked: Car - Engine Size: 4 | Power Source GASOLINE compared to Car - Engine Size: 6 | Power Source FUELOIL
+Car compareTo() invoked: Car - Engine Size: 4 | Power Source GASOLINE compared to Car - Engine Size: 4 | Power Source GASOLINE
+Line 29 - add(Car - Engine Size: 4 | Power Source GASOLINE) returned: false
+Bus compareTo() invoked: Bus - Bus Length: 300 | Power Source DEISEL compared to Bus - Bus Length: 300 | Power Source DEISEL
+Line 30 - add(Bus - Bus Length: 300 | Power Source DEISEL) returned: true
+Bus compareTo() invoked: Bus - Bus Length: 500 | Power Source GASOLINE compared to Bus - Bus Length: 300 | Power Source DEISEL
+Line 31 - add(Bus - Bus Length: 500 | Power Source GASOLINE) returned: true
+Bus compareTo() invoked: Bus - Bus Length: 450 | Power Source ELECTRICITY compared to Bus - Bus Length: 300 | Power Source DEISEL
+Bus compareTo() invoked: Bus - Bus Length: 450 | Power Source ELECTRICITY compared to Bus - Bus Length: 500 | Power Source GASOLINE
+Line 32 - add(Bus - Bus Length: 450 | Power Source ELECTRICITY) returned: true
+Bus compareTo() invoked: Bus - Bus Length: 450 | Power Source FUELOIL compared to Bus - Bus Length: 450 | Power Source ELECTRICITY
+Bus compareTo() invoked: Bus - Bus Length: 450 | Power Source FUELOIL compared to Bus - Bus Length: 500 | Power Source GASOLINE
+Line 33 - add(Bus - Bus Length: 450 | Power Source FUELOIL) returned: true
+Bus compareTo() invoked: Bus - Bus Length: 300 | Power Source DEISEL compared to Bus - Bus Length: 450 | Power Source ELECTRICITY
+Bus compareTo() invoked: Bus - Bus Length: 300 | Power Source DEISEL compared to Bus - Bus Length: 300 | Power Source DEISEL
+Line 34 - add(Bus - Bus Length: 300 | Power Source DEISEL) returned: false
+Bus compareTo() invoked: Bus - Bus Length: 120 | Power Source GASOLINE compared to Bus - Bus Length: 450 | Power Source ELECTRICITY
+Bus compareTo() invoked: Bus - Bus Length: 120 | Power Source GASOLINE compared to Bus - Bus Length: 300 | Power Source DEISEL
+Line 35 - add(Bus - Bus Length: 120 | Power Source GASOLINE) returned: true
+Bus compareTo() invoked: Bus - Bus Length: 700 | Power Source ELECTRICITY compared to Bus - Bus Length: 450 | Power Source ELECTRICITY
+Bus compareTo() invoked: Bus - Bus Length: 700 | Power Source ELECTRICITY compared to Bus - Bus Length: 500 | Power Source GASOLINE
+Line 36 - add(Bus - Bus Length: 700 | Power Source ELECTRICITY) returned: true
+Line 37 - Invalid bus length 50: must be between 100 and 700
+edu.monmouth.vehicle.BusException: Invalid bus length 50: must be between 100 and 700
+	at Assignment_4/edu.monmouth.vehicle.Bus.setBusLength(Bus.java:20)
+	at Assignment_4/edu.monmouth.vehicle.Bus.<init>(Bus.java:10)
+	at Assignment_4/edu.monmouth.hw4.HW4.addVehicle(HW4.java:276)
+	at Assignment_4/edu.monmouth.hw4.HW4.readDataFile(HW4.java:207)
+	at Assignment_4/edu.monmouth.hw4.HW4.main(HW4.java:33)
+Line 38 - Invalid bus length 9000: must be between 100 and 700
+edu.monmouth.vehicle.BusException: Invalid bus length 9000: must be between 100 and 700
+	at Assignment_4/edu.monmouth.vehicle.Bus.setBusLength(Bus.java:20)
+	at Assignment_4/edu.monmouth.vehicle.Bus.<init>(Bus.java:10)
+	at Assignment_4/edu.monmouth.hw4.HW4.addVehicle(HW4.java:276)
+	at Assignment_4/edu.monmouth.hw4.HW4.readDataFile(HW4.java:207)
+	at Assignment_4/edu.monmouth.hw4.HW4.main(HW4.java:33)
+Line 39 - Invalid bus information
+Line 40 - Invalid bus information
+Line 41 - Invalid line, expected a vehicle type, a power source and a size
+
+---- Car TreeSet - ascending by engine size, then power source ----
+Number of elements: 11
+Car - Engine Size: 1 | Power Source DEISEL
+Car - Engine Size: 4 | Power Source FUELOIL
+Car - Engine Size: 4 | Power Source GASOLINE
+Car - Engine Size: 5 | Power Source GASOLINE
+Car - Engine Size: 6 | Power Source FUELOIL
+Car - Engine Size: 6 | Power Source DEISEL
+Car - Engine Size: 9 | Power Source FUELOIL
+Car - Engine Size: 9 | Power Source GASOLINE
+Car - Engine Size: 10 | Power Source ELECTRICITY
+Car - Engine Size: 10 | Power Source DEISEL
+Car - Engine Size: 11 | Power Source ELECTRICITY
+
+---- Boat TreeSet - ascending by length, then power source ----
+Number of elements: 6
+Boat - Boat Length: 42 | Power Source: ELECTRICITY
+Boat - Boat Length: 100 | Power Source: GASOLINE
+Boat - Boat Length: 110 | Power Source: FUELOIL
+Boat - Boat Length: 300 | Power Source: ELECTRICITY
+Boat - Boat Length: 300 | Power Source: FUELOIL
+Boat - Boat Length: 330 | Power Source: ELECTRICITY
+
+---- Bus TreeSet - ascending by length, then power source ----
+Number of elements: 6
+Bus - Bus Length: 120 | Power Source GASOLINE
+Bus - Bus Length: 300 | Power Source DEISEL
+Bus - Bus Length: 450 | Power Source ELECTRICITY
+Bus - Bus Length: 450 | Power Source FUELOIL
+Bus - Bus Length: 500 | Power Source GASOLINE
+Bus - Bus Length: 700 | Power Source ELECTRICITY
+
+---- Reading vehiclesHW4.txt and populating the TreeSets (Comparator ordering) ----
+CarEngineSize compare() invoked: Car - Engine Size: 4 | Power Source GASOLINE compared to Car - Engine Size: 4 | Power Source GASOLINE
+Line 2 - add(Car - Engine Size: 4 | Power Source GASOLINE) returned: true
+CarEngineSize compare() invoked: Car - Engine Size: 4 | Power Source FUELOIL compared to Car - Engine Size: 4 | Power Source GASOLINE
+Line 3 - add(Car - Engine Size: 4 | Power Source FUELOIL) returned: false
+CarEngineSize compare() invoked: Car - Engine Size: 5 | Power Source GASOLINE compared to Car - Engine Size: 4 | Power Source GASOLINE
+Line 4 - add(Car - Engine Size: 5 | Power Source GASOLINE) returned: true
+BoatLength compare() invoked: Boat - Boat Length: 100 | Power Source: GASOLINE compared to Boat - Boat Length: 100 | Power Source: GASOLINE
+Line 5 - add(Boat - Boat Length: 100 | Power Source: GASOLINE) returned: true
+BoatLength compare() invoked: Boat - Boat Length: 100 | Power Source: GASOLINE compared to Boat - Boat Length: 100 | Power Source: GASOLINE
+Line 6 - add(Boat - Boat Length: 100 | Power Source: GASOLINE) returned: false
+BoatLength compare() invoked: Boat - Boat Length: 110 | Power Source: FUELOIL compared to Boat - Boat Length: 100 | Power Source: GASOLINE
+Line 7 - add(Boat - Boat Length: 110 | Power Source: FUELOIL) returned: true
+Line 8 - Invalid line, expected a vehicle type, a power source and a size
+Line 9 - Invalid boat information
+Line 10 - Invalid vehicle type
+CarEngineSize compare() invoked: Car - Engine Size: 6 | Power Source FUELOIL compared to Car - Engine Size: 4 | Power Source GASOLINE
+CarEngineSize compare() invoked: Car - Engine Size: 6 | Power Source FUELOIL compared to Car - Engine Size: 5 | Power Source GASOLINE
+Line 11 - add(Car - Engine Size: 6 | Power Source FUELOIL) returned: true
+Line 12 - Invalid boat information
+CarEngineSize compare() invoked: Car - Engine Size: 6 | Power Source DEISEL compared to Car - Engine Size: 5 | Power Source GASOLINE
+CarEngineSize compare() invoked: Car - Engine Size: 6 | Power Source DEISEL compared to Car - Engine Size: 6 | Power Source FUELOIL
+Line 13 - add(Car - Engine Size: 6 | Power Source DEISEL) returned: false
+BoatLength compare() invoked: Boat - Boat Length: 300 | Power Source: ELECTRICITY compared to Boat - Boat Length: 100 | Power Source: GASOLINE
+BoatLength compare() invoked: Boat - Boat Length: 300 | Power Source: ELECTRICITY compared to Boat - Boat Length: 110 | Power Source: FUELOIL
+Line 14 - add(Boat - Boat Length: 300 | Power Source: ELECTRICITY) returned: true
+BoatLength compare() invoked: Boat - Boat Length: 300 | Power Source: FUELOIL compared to Boat - Boat Length: 110 | Power Source: FUELOIL
+BoatLength compare() invoked: Boat - Boat Length: 300 | Power Source: FUELOIL compared to Boat - Boat Length: 300 | Power Source: ELECTRICITY
+Line 15 - add(Boat - Boat Length: 300 | Power Source: FUELOIL) returned: false
+BoatLength compare() invoked: Boat - Boat Length: 330 | Power Source: ELECTRICITY compared to Boat - Boat Length: 110 | Power Source: FUELOIL
+BoatLength compare() invoked: Boat - Boat Length: 330 | Power Source: ELECTRICITY compared to Boat - Boat Length: 300 | Power Source: ELECTRICITY
+Line 16 - add(Boat - Boat Length: 330 | Power Source: ELECTRICITY) returned: true
+BoatLength compare() invoked: Boat - Boat Length: 300 | Power Source: FUELOIL compared to Boat - Boat Length: 110 | Power Source: FUELOIL
+BoatLength compare() invoked: Boat - Boat Length: 300 | Power Source: FUELOIL compared to Boat - Boat Length: 300 | Power Source: ELECTRICITY
+Line 17 - add(Boat - Boat Length: 300 | Power Source: FUELOIL) returned: false
+CarEngineSize compare() invoked: Car - Engine Size: 9 | Power Source GASOLINE compared to Car - Engine Size: 5 | Power Source GASOLINE
+CarEngineSize compare() invoked: Car - Engine Size: 9 | Power Source GASOLINE compared to Car - Engine Size: 6 | Power Source FUELOIL
+Line 18 - add(Car - Engine Size: 9 | Power Source GASOLINE) returned: true
+Line 19 - Invalid engine size -98: must be between 1 and 199
+edu.monmouth.vehicle.CarException: Invalid engine size -98: must be between 1 and 199
+	at Assignment_4/edu.monmouth.vehicle.Car.setEngineSize(Car.java:20)
+	at Assignment_4/edu.monmouth.vehicle.Car.<init>(Car.java:10)
+	at Assignment_4/edu.monmouth.hw4.HW4.addVehicle(HW4.java:238)
+	at Assignment_4/edu.monmouth.hw4.HW4.readDataFile(HW4.java:207)
+	at Assignment_4/edu.monmouth.hw4.HW4.main(HW4.java:49)
+Line 20 - Invalid car information
+Line 21 - Invalid line, expected a vehicle type, a power source and a size
+Line 22 - Invalid boat length 81902: must be between 1 and 1300
+edu.monmouth.vehicle.BoatException: Invalid boat length 81902: must be between 1 and 1300
+	at Assignment_4/edu.monmouth.vehicle.Boat.setBoatLength(Boat.java:20)
+	at Assignment_4/edu.monmouth.vehicle.Boat.<init>(Boat.java:10)
+	at Assignment_4/edu.monmouth.hw4.HW4.addVehicle(HW4.java:257)
+	at Assignment_4/edu.monmouth.hw4.HW4.readDataFile(HW4.java:207)
+	at Assignment_4/edu.monmouth.hw4.HW4.main(HW4.java:49)
+CarEngineSize compare() invoked: Car - Engine Size: 10 | Power Source ELECTRICITY compared to Car - Engine Size: 5 | Power Source GASOLINE
+CarEngineSize compare() invoked: Car - Engine Size: 10 | Power Source ELECTRICITY compared to Car - Engine Size: 6 | Power Source FUELOIL
+CarEngineSize compare() invoked: Car - Engine Size: 10 | Power Source ELECTRICITY compared to Car - Engine Size: 9 | Power Source GASOLINE
+Line 23 - add(Car - Engine Size: 10 | Power Source ELECTRICITY) returned: true
+CarEngineSize compare() invoked: Car - Engine Size: 11 | Power Source ELECTRICITY compared to Car - Engine Size: 5 | Power Source GASOLINE
+CarEngineSize compare() invoked: Car - Engine Size: 11 | Power Source ELECTRICITY compared to Car - Engine Size: 9 | Power Source GASOLINE
+CarEngineSize compare() invoked: Car - Engine Size: 11 | Power Source ELECTRICITY compared to Car - Engine Size: 10 | Power Source ELECTRICITY
+Line 24 - add(Car - Engine Size: 11 | Power Source ELECTRICITY) returned: true
+CarEngineSize compare() invoked: Car - Engine Size: 10 | Power Source DEISEL compared to Car - Engine Size: 5 | Power Source GASOLINE
+CarEngineSize compare() invoked: Car - Engine Size: 10 | Power Source DEISEL compared to Car - Engine Size: 9 | Power Source GASOLINE
+CarEngineSize compare() invoked: Car - Engine Size: 10 | Power Source DEISEL compared to Car - Engine Size: 10 | Power Source ELECTRICITY
+Line 25 - add(Car - Engine Size: 10 | Power Source DEISEL) returned: false
+CarEngineSize compare() invoked: Car - Engine Size: 1 | Power Source DEISEL compared to Car - Engine Size: 5 | Power Source GASOLINE
+CarEngineSize compare() invoked: Car - Engine Size: 1 | Power Source DEISEL compared to Car - Engine Size: 4 | Power Source GASOLINE
+Line 26 - add(Car - Engine Size: 1 | Power Source DEISEL) returned: true
+CarEngineSize compare() invoked: Car - Engine Size: 9 | Power Source FUELOIL compared to Car - Engine Size: 5 | Power Source GASOLINE
+CarEngineSize compare() invoked: Car - Engine Size: 9 | Power Source FUELOIL compared to Car - Engine Size: 9 | Power Source GASOLINE
+Line 27 - add(Car - Engine Size: 9 | Power Source FUELOIL) returned: false
+BoatLength compare() invoked: Boat - Boat Length: 42 | Power Source: ELECTRICITY compared to Boat - Boat Length: 110 | Power Source: FUELOIL
+BoatLength compare() invoked: Boat - Boat Length: 42 | Power Source: ELECTRICITY compared to Boat - Boat Length: 100 | Power Source: GASOLINE
+Line 28 - add(Boat - Boat Length: 42 | Power Source: ELECTRICITY) returned: true
+CarEngineSize compare() invoked: Car - Engine Size: 4 | Power Source GASOLINE compared to Car - Engine Size: 5 | Power Source GASOLINE
+CarEngineSize compare() invoked: Car - Engine Size: 4 | Power Source GASOLINE compared to Car - Engine Size: 4 | Power Source GASOLINE
+Line 29 - add(Car - Engine Size: 4 | Power Source GASOLINE) returned: false
+BusLength compare() invoked: Bus - Bus Length: 300 | Power Source DEISEL compared to Bus - Bus Length: 300 | Power Source DEISEL
+Line 30 - add(Bus - Bus Length: 300 | Power Source DEISEL) returned: true
+BusLength compare() invoked: Bus - Bus Length: 500 | Power Source GASOLINE compared to Bus - Bus Length: 300 | Power Source DEISEL
+Line 31 - add(Bus - Bus Length: 500 | Power Source GASOLINE) returned: true
+BusLength compare() invoked: Bus - Bus Length: 450 | Power Source ELECTRICITY compared to Bus - Bus Length: 300 | Power Source DEISEL
+BusLength compare() invoked: Bus - Bus Length: 450 | Power Source ELECTRICITY compared to Bus - Bus Length: 500 | Power Source GASOLINE
+Line 32 - add(Bus - Bus Length: 450 | Power Source ELECTRICITY) returned: true
+BusLength compare() invoked: Bus - Bus Length: 450 | Power Source FUELOIL compared to Bus - Bus Length: 450 | Power Source ELECTRICITY
+Line 33 - add(Bus - Bus Length: 450 | Power Source FUELOIL) returned: false
+BusLength compare() invoked: Bus - Bus Length: 300 | Power Source DEISEL compared to Bus - Bus Length: 450 | Power Source ELECTRICITY
+BusLength compare() invoked: Bus - Bus Length: 300 | Power Source DEISEL compared to Bus - Bus Length: 300 | Power Source DEISEL
+Line 34 - add(Bus - Bus Length: 300 | Power Source DEISEL) returned: false
+BusLength compare() invoked: Bus - Bus Length: 120 | Power Source GASOLINE compared to Bus - Bus Length: 450 | Power Source ELECTRICITY
+BusLength compare() invoked: Bus - Bus Length: 120 | Power Source GASOLINE compared to Bus - Bus Length: 300 | Power Source DEISEL
+Line 35 - add(Bus - Bus Length: 120 | Power Source GASOLINE) returned: true
+BusLength compare() invoked: Bus - Bus Length: 700 | Power Source ELECTRICITY compared to Bus - Bus Length: 450 | Power Source ELECTRICITY
+BusLength compare() invoked: Bus - Bus Length: 700 | Power Source ELECTRICITY compared to Bus - Bus Length: 500 | Power Source GASOLINE
+Line 36 - add(Bus - Bus Length: 700 | Power Source ELECTRICITY) returned: true
+Line 37 - Invalid bus length 50: must be between 100 and 700
+edu.monmouth.vehicle.BusException: Invalid bus length 50: must be between 100 and 700
+	at Assignment_4/edu.monmouth.vehicle.Bus.setBusLength(Bus.java:20)
+	at Assignment_4/edu.monmouth.vehicle.Bus.<init>(Bus.java:10)
+	at Assignment_4/edu.monmouth.hw4.HW4.addVehicle(HW4.java:276)
+	at Assignment_4/edu.monmouth.hw4.HW4.readDataFile(HW4.java:207)
+	at Assignment_4/edu.monmouth.hw4.HW4.main(HW4.java:49)
+Line 38 - Invalid bus length 9000: must be between 100 and 700
+edu.monmouth.vehicle.BusException: Invalid bus length 9000: must be between 100 and 700
+	at Assignment_4/edu.monmouth.vehicle.Bus.setBusLength(Bus.java:20)
+	at Assignment_4/edu.monmouth.vehicle.Bus.<init>(Bus.java:10)
+	at Assignment_4/edu.monmouth.hw4.HW4.addVehicle(HW4.java:276)
+	at Assignment_4/edu.monmouth.hw4.HW4.readDataFile(HW4.java:207)
+	at Assignment_4/edu.monmouth.hw4.HW4.main(HW4.java:49)
+Line 39 - Invalid bus information
+Line 40 - Invalid bus information
+Line 41 - Invalid line, expected a vehicle type, a power source and a size
+
+---- Car TreeSet with CarEngineSize - descending solely by engine size ----
+Number of elements: 7
+Car - Engine Size: 11 | Power Source ELECTRICITY
+Car - Engine Size: 10 | Power Source ELECTRICITY
+Car - Engine Size: 9 | Power Source GASOLINE
+Car - Engine Size: 6 | Power Source FUELOIL
+Car - Engine Size: 5 | Power Source GASOLINE
+Car - Engine Size: 4 | Power Source GASOLINE
+Car - Engine Size: 1 | Power Source DEISEL
+
+---- Boat TreeSet with BoatLength - descending solely by length ----
+Number of elements: 5
+Boat - Boat Length: 330 | Power Source: ELECTRICITY
+Boat - Boat Length: 300 | Power Source: ELECTRICITY
+Boat - Boat Length: 110 | Power Source: FUELOIL
+Boat - Boat Length: 100 | Power Source: GASOLINE
+Boat - Boat Length: 42 | Power Source: ELECTRICITY
+
+---- Bus TreeSet with BusLength - descending solely by length ----
+Number of elements: 5
+Bus - Bus Length: 700 | Power Source ELECTRICITY
+Bus - Bus Length: 500 | Power Source GASOLINE
+Bus - Bus Length: 450 | Power Source ELECTRICITY
+Bus - Bus Length: 300 | Power Source DEISEL
+Bus - Bus Length: 120 | Power Source GASOLINE
+
+Assignment 4 - In Class Part 2:
+Boat in PriorityQueue: contains(Boat - Boat Length: 100 | Power Source: GASOLINE) returned: true
+Boat not in PriorityQueue: contains(Boat - Boat Length: 500 | Power Source: DEISEL) returned: false
+Boat compareTo() invoked: Boat - Boat Length: 100 | Power Source: GASOLINE compared to Boat - Boat Length: 110 | Power Source: FUELOIL
+Boat compareTo() invoked: Boat - Boat Length: 330 | Power Source: ELECTRICITY compared to Boat - Boat Length: 100 | Power Source: GASOLINE
+Boat compareTo() invoked: Boat - Boat Length: 300 | Power Source: ELECTRICITY compared to Boat - Boat Length: 300 | Power Source: FUELOIL
+Boat compareTo() invoked: Boat - Boat Length: 330 | Power Source: ELECTRICITY compared to Boat - Boat Length: 300 | Power Source: ELECTRICITY
+Polled: Boat - Boat Length: 42 | Power Source: ELECTRICITY
+Boat compareTo() invoked: Boat - Boat Length: 300 | Power Source: ELECTRICITY compared to Boat - Boat Length: 110 | Power Source: FUELOIL
+Boat compareTo() invoked: Boat - Boat Length: 300 | Power Source: FUELOIL compared to Boat - Boat Length: 110 | Power Source: FUELOIL
+Polled: Boat - Boat Length: 100 | Power Source: GASOLINE
+Boat compareTo() invoked: Boat - Boat Length: 300 | Power Source: ELECTRICITY compared to Boat - Boat Length: 300 | Power Source: FUELOIL
+Boat compareTo() invoked: Boat - Boat Length: 330 | Power Source: ELECTRICITY compared to Boat - Boat Length: 300 | Power Source: ELECTRICITY
+Polled: Boat - Boat Length: 110 | Power Source: FUELOIL
+Boat compareTo() invoked: Boat - Boat Length: 300 | Power Source: FUELOIL compared to Boat - Boat Length: 330 | Power Source: ELECTRICITY
+Polled: Boat - Boat Length: 300 | Power Source: ELECTRICITY
+Polled: Boat - Boat Length: 300 | Power Source: FUELOIL
+Polled: Boat - Boat Length: 330 | Power Source: ELECTRICITY

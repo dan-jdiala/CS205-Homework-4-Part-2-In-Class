@@ -1,0 +1,9 @@
+Assignment 4 Questions
+
+1. O(log n). Each add walks from the root of the tree down to a leaf, and the tree is kept balanced, so the number of comparisons grows with the height of the tree, log n, instead of the number of elements.
+
+2. A red-black tree, which is a self-balancing binary search tree. TreeSet is backed by a TreeMap, and TreeMap is the red-black tree implementation.
+
+3. When the TreeSet is created with the default constructor, it uses the compareTo() method of the element's class (the Comparable interface - natural ordering). When the TreeSet is created with a Comparator (CarEngineSize, BoatLength, BusLength), it uses the compare() method of that Comparator instead. The same method also decides duplicates: if it returns 0 the TreeSet treats the two objects as the same element and add() returns false.
+
+4. Properties extends Hashtable. Because it is a hash table, getProperty() hashes the key and goes straight to its bucket, so it is O(1) on average.
